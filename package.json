@@ -23,9 +23,6 @@
     "recommended.mjs",
     "angular-recommended.mjs"
   ],
-  "overrides": {
-    "minimatch": ">=5.0.7"
-  },
   "peerDependencies": {
     "angular-eslint": ">= 20",
     "eslint": ">= 9",
