@@ -1,8 +1,8 @@
 # ACR eslint config
 
 ACR recommended typescript + prettier + eslint rules based off a strict ruleset, specifically:
-- [plugin:prettier/recommended](https://github.com/typescript-eslint/typescript-eslint/blob/main/packages/eslint-plugin/src/configs/strict-type-checked.ts).
-- [plugin:@typescript-eslint/strict-type-checked](https://github.com/prettier/eslint-plugin-prettier/blob/master/recommended.js)
+- [plugin:@typescript-eslint/strict-type-checked](https://github.com/typescript-eslint/typescript-eslint/blob/main/packages/eslint-plugin/src/configs/flat/strict-type-checked.ts).
+- [plugin:prettier/recommended](https://github.com/prettier/eslint-plugin-prettier/blob/master/recommended.js)
 
 Because eslint is [annoying to configure](https://github.com/eslint/eslint/discussions/20500), this package aims to provide some sane defaults without all the fiddly bits.
 
